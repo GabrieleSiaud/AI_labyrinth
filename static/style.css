@@ -18,7 +18,7 @@ margin:0;
 padding:10px;
 }
 
-#butt{
+.butt{
 padding:5px 10px;
 gap:2px;
 background-color: rgb(53, 67, 79);
@@ -27,7 +27,7 @@ border:none;
 font-size: 16px;
 }
 
-#butt:hover{
+.butt:hover{
 background-color: rgb(81, 98, 112);
 }
 

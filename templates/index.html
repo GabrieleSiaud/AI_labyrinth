@@ -9,13 +9,17 @@
     <header>
         <h1>A* algorithm Maze Solver</h1>
 
-        <button id="butt" onclick="generateGrid()">Generate Grid</button>
-        <button id="butt" onclick="solveMaze()">Solve with A*</button>
+        <button class="butt" id="generateBtn">Generate a maze</button>
+        <button class="butt" id="solveBtn">Solve</button>
     </header>
 
     <div id="grid"></div>
 
     <script src="/static/script.js"></script>
+    <script>
+        document.getElementById("generateBtn").addEventListener("click", generateGrid)
+        document.getElementById("solveBtn").addEventListener("click", solveMaze)
+    </script>
 
 </body>
 </html>
