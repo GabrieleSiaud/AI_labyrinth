@@ -59,3 +59,9 @@ background: rgb(0, 196, 0);
 .goal{
 background: rgb(255, 0, 0);
 }
+
+#message{
+margin-top: 10px;
+color: red;
+font-weight: bolder;
+}
